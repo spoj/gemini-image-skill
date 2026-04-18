@@ -7,8 +7,7 @@ Designed for [pi](https://github.com/badlogic/pi-coding-agent) and other Agent-S
 ## Install (pi)
 
 ```bash
-git clone https://github.com/spoj/gemini-image-skill.git ~/src/gemini-image-skill
-ln -s ~/src/gemini-image-skill ~/.pi/agent/skills/gemini-image
+git clone https://github.com/spoj/gemini-image-skill.git ~/.pi/agent/skills/gemini-image-skill
 ```
 
 ## Requirements

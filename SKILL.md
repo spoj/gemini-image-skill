@@ -1,5 +1,5 @@
 ---
-name: gemini-image
+name: gemini-image-skill
 description: Generate and edit images using Gemini image models (gemini-3-pro-image-preview, gemini-3.1-flash-image-preview). Use when the user wants to create, generate, edit, or transform images via AI. Triggers on requests like "generate an image", "create a picture", "edit this photo", "make a logo", or any image creation/manipulation task.
 compatibility: Requires `uv` and a Gemini API key (via `llm keys set gemini`, LLM_GEMINI_KEY, or GEMINI_API_KEY).
 ---
